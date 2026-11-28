@@ -11,4 +11,8 @@ The proof is stored here as base64 text in LOCK_v4.txt.upgraded.ots.b64. To rest
 
 Caveat: the block time (21:28:15Z) is about 12 minutes after the v4 gate started (21:16:36Z). This anchor proves the lock existed by 21:28:15Z. It does not prove the rules came before the gate. That ordering rests on the GitHub server-side push time (21:15:24Z) of commit 0808ee5b70c335fc13c16c41f98b58149f70c205.
 
-Verify: put LOCK_v4.txt next to the proof and run `ots verify LOCK_v4.txt.upgraded.ots -f LOCK_v4.txt`.
+Verify: LOCK_v4.txt is now in this repo. Put it next to the proof, then run these in order:
+
+1. `base64 -d LOCK_v4.txt.upgraded.ots.b64 > LOCK_v4.txt.upgraded.ots`
+2. `echo "471a978dfbf8cd6dc6d7723b2b8ea18bed26747e7b25026e37bfa85962f3ad89  LOCK_v4.txt.upgraded.ots" | sha256sum -c`
+3. `ots verify LOCK_v4.txt.upgraded.ots -f LOCK_v4.txt`
