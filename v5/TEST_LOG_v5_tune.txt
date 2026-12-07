@@ -1,0 +1,28 @@
+test_baseline_calls_equal_raw_invocations (test_v5.TestCallCounting.test_baseline_calls_equal_raw_invocations) ... ok
+test_clean_mode_count_formula (test_v5.TestCallCounting.test_clean_mode_count_formula) ... ok
+test_method_calls_include_listwise (test_v5.TestCallCounting.test_method_calls_include_listwise) ... ok
+test_quicksort_self_compare_not_counted (test_v5.TestCallCounting.test_quicksort_self_compare_not_counted) ... ok
+test_stats_calls_equal_raw_invocations (test_v5.TestCallCounting.test_stats_calls_equal_raw_invocations) ... ok
+test_all_candidates_exact_p0 (test_v5.TestExactAtP0.test_all_candidates_exact_p0) ... ok
+test_baselines_exact_p0 (test_v5.TestExactAtP0.test_baselines_exact_p0) ... ok
+test_acyclicity_is_runtime_error (test_v5.TestRepair.test_acyclicity_is_runtime_error) ... /workspace/link/tbs_v5_tune/test_v5.py:179: ResourceWarning: unclosed file <_io.TextIOWrapper name='sort_v5.py' mode='r' encoding='UTF-8'>
+  src = open("sort_v5.py").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_false_alarm_revokes_new_evidence (test_v5.TestRepair.test_false_alarm_revokes_new_evidence) ... ok
+test_noisy_runs_are_permutations_and_acyclic (test_v5.TestRepair.test_noisy_runs_are_permutations_and_acyclic) ... ok
+test_runs_under_python_O (test_v5.TestRepair.test_runs_under_python_O) ... ok
+test_wrong_edge_is_reversed (test_v5.TestRepair.test_wrong_edge_is_reversed) ... ok
+test_gate_seeds_refused (test_v5.TestSeedGuard.test_gate_seeds_refused) ... ok
+test_no_gate_seed_constant (test_v5.TestSeedGuard.test_no_gate_seed_constant) ... ok
+test_all_zero_sort_returns_permutation (test_v5.TestTies.test_all_zero_sort_returns_permutation) ... ok
+test_even_tally_continue (test_v5.TestTies.test_even_tally_continue) ... ok
+test_kendall_permutation_and_nonpermutation (test_v5.TestTies.test_kendall_permutation_and_nonpermutation) ... ok
+test_odd_kmax_strict_cannot_tie (test_v5.TestTies.test_odd_kmax_strict_cannot_tie) ... ok
+test_weakest_key_order (test_v5.TestTies.test_weakest_key_order) ... ok
+test_zero_cmp_vote_has_no_direction (test_v5.TestTies.test_zero_cmp_vote_has_no_direction) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 1.161s
+
+OK
